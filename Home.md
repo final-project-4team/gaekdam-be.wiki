@@ -1,6 +1,6 @@
 - ### 화면 설계서
   <details> <summary>화면 설계서</summary>
-  [바로가기] https://www.figma.com/design/ZFiVUIj6o5Xbcj5I0pOCky/%EC%B5%9C%EC%A2%85-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0-1&p=f&t=aJuRvgQ6vPVidrht-0
+  [바로가기] https://github.com/final-project-4team/gaekdam-be.wiki.git
   <br>
     
     </details> 
