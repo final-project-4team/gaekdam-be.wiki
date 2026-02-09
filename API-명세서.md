@@ -1,0 +1,1 @@
+<img width="1897" height="873" alt="화면 캡처 2025-11-07 111530" src="https://github.com/user-attachments/assets/9f9ba993-a1ed-4573-afb2-a8811a24a44f" />
