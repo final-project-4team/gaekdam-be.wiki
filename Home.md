@@ -1,6 +1,6 @@
 - ### 화면 설계서
   <details> <summary>화면 설계서</summary>
-  [바로가기](https://github.com/final-project-4team/gaekdam-be.wiki.git)
+  [바로가기](https://github.com/final-project-4team/gaekdam-be.wiki)
     </details> 
 
 - ### 시스템 아키텍처 구조도
